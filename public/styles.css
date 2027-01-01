@@ -65,3 +65,12 @@ footer{max-width:1180px;margin:0 auto;padding:40px 22px 70px}
  .hero-photo img{aspect-ratio:4/3}
  section{padding:40px 18px}
 }
+.place h2 span{color:var(--coral)}
+.place-gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px;margin:28px 0}
+.place-gallery figure{margin:0}
+.place-gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 20px 44px rgba(43,18,38,.18)}
+.place-gallery .place-main img{aspect-ratio:4/5}
+.place-gallery figcaption{margin-top:10px;font-size:1rem;color:var(--muted);font-weight:700}
+.place-cards{margin-top:8px}
+.place-cta{margin-top:30px}
+@media(max-width:860px){.place-gallery{grid-template-columns:1fr}.place-gallery img{aspect-ratio:4/3}}
