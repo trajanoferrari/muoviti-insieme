@@ -1,0 +1,18 @@
+name = "muoviti-insieme"
+main = "worker/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[vars]
+# SUPABASE_URL da impostare quando il progetto Supabase di Trajano è pronto;
+# finché manca, /api/* risponde 503 "Registro non ancora collegato".
+# SUPABASE_URL = "https://REPLACE-PROJECT-REF.supabase.co"
+# SUPABASE_SERVICE_KEY: secret del Worker, mai nel repo.
+# Impostare con: wrangler secret put SUPABASE_SERVICE_KEY
+
+[[kv_namespaces]]
+binding = "ASSETS_KV"
+id = "df840db033fb452f958bad56034225ac"

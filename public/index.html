@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muoviti Insieme — Catania · muoversi, sentirsi vivi, insieme</title>
+<meta name="description" content="Una comunità del mattino a Catania per chi vuole muoversi e sentirsi vivo: ginnastica funzionale, danza, musica, camminata con le cuffie e caffè insieme.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#fff6ea">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#oggi">MUOVITI<br>INSIEME</a>
+  <nav aria-label="Sezioni">
+    <a href="#oggi">Oggi</a><a href="#base">Corpo forte</a><a href="#balliamo">Balliamo</a><a href="#corpo">Corpo</a>
+    <a href="#tavola">A tavola</a><a href="#testa">Testa e cuore</a><a href="#catania">Catania insieme</a>
+    <a href="#settimana">La mia settimana</a><a href="#riconoscimenti">I più presenti</a>
+  </nav>
+  <a class="btn small" href="#lista">Entra nella lista</a>
+</header>
+
+<main>
+<section class="hero" id="oggi">
+  <div class="hero-text">
+    <p class="kicker">Catania · online e in presenza</p>
+    <h1>MUOVITI<br><span>INSIEME</span></h1>
+    <p class="signature">muoversi, sentirsi vivi, insieme</p>
+    <p class="lead">Non un’altra app. Una comunità del mattino: tre minuti per iniziare la giornata muovendoti, poi danza, corpo, musica e persone che sanno il tuo nome.</p>
+    <div class="cta-row"><a class="btn" href="#buongiorno">Fai il Buongiorno di oggi</a><a class="btn ghost" href="#lista">Voglio esserci</a></div>
+    <p class="steps" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i></p>
+  </div>
+  <figure class="hero-photo"><img src="assets/casal-mar.jpg" alt="Trajano e Alessandra insieme, con il mare dietro"></figure>
+</section>
+
+<section class="card ritual" id="buongiorno">
+  <p class="kicker">Il rituale di ogni mattina · circa 3 minuti</p>
+  <h2>Buongiorno Muoviti</h2>
+  <div class="grid3">
+    <article><span class="num">1</span><h3>La parola di oggi</h3><p class="word" id="wordToday">Presenza</p><p id="wordText">Oggi non serve fare tutto. Serve esserci.</p></article>
+    <article><span class="num">2</span><h3>Il gesto funzionale</h3><p id="gestureToday"><strong>Alzati e siediti</strong> da una sedia stabile, 5 volte, piano. È il gesto che ti rimette in piedi nella vita di ogni giorno.</p><p class="note">Fermati se senti dolore o giramento di testa.</p></article>
+    <article><span class="num">3</span><h3>La canzone di oggi</h3><p id="songToday"></p><p id="stepToday"></p><div id="songPlayer"></div><p class="note">Ogni giorno Trajano propone una canzone nuova, collegata al passo del giorno. Sotto, in Balliamo, trovi tutta la playlist.</p></article>
+  </div>
+  <div class="presence-box">
+    <button class="btn big" id="presenceBtn" type="button">Oggi mi sono mosso / mossa ✓</button>
+    <p id="presenceStatus" role="status">La presenza è autodichiarata, sulla fiducia. Conta per le stelle e per il Sigillo del mese.</p>
+    <div class="week" id="weekDots" aria-label="La tua settimana"></div>
+    <p class="note" id="tomorrowPreview"></p>
+  </div>
+</section>
+
+<section class="split" id="base">
+  <figure><img src="assets/alessandra-equilibrio.jpg" alt="Alessandra in equilibrio nel parco"></figure>
+  <div>
+    <p class="kicker">Con Alessandra · corpo e cura</p>
+    <h2>Ginnastica funzionale</h2>
+    <p class="lead">Il corpo che regge la vita di ogni giorno: alzarsi, salire le scale, portare la spesa, piegarsi e rialzarsi.</p>
+    <p>È l’area di <strong>Alessandra Barone</strong>, online e in presenza: forza utile, equilibrio e mobilità, con attenzione a ogni persona. Ginnastica funzionale, mobility, Pilates e allenamento outdoor, online e in presenza, nei parchi di Catania.</p>
+    <ul class="chips"><li>Alzarsi dalla sedia</li><li>Scale</li><li>Portare e sollevare</li><li>Equilibrio</li><li>Outdoor nel parco</li><li>Piegarsi sicuri</li></ul>
+  </div>
+</section>
+
+<section id="primi7">
+  <p class="kicker">Per cominciare senza fretta</p><h2>I primi 7 giorni</h2>
+  <div class="days" id="daysGrid"></div>
+</section>
+
+<section class="split reverse" id="balliamo">
+  <div>
+    <p class="kicker">Con Trajano · musica e parola</p><h2>Balliamo</h2>
+    <p class="lead">Un passo alla volta, senza vergogna di non stare al passo. La danza qui è gioia, coordinazione e compagnia.</p>
+    <p>Coreografie semplici da fare anche a casa, seduti o in piedi, e la playlist delle lezioni sempre a portata di mano.</p>
+    <iframe title="Playlist Muoviti Insieme su Spotify" style="border-radius:16px;width:100%;height:352px;border:0" src="https://open.spotify.com/embed/playlist/2SXvVFtdkZe3FFWDUHF7ay?utm_source=generator" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><p>La musica suona qui dentro. Se hai Spotify, accedi una volta e ascolti i brani interi; senza account senti le anteprime.</p>
+  </div>
+  <figure><img src="assets/casal-praia.jpg" alt="Trajano e Alessandra che ballano insieme"></figure>
+</section>
+
+<section class="grid2">
+  <article class="card" id="corpo"><p class="kicker">Corpo</p><h2>Seduti o in piedi</h2>
+    <p>Ogni esercizio ha due versioni: <strong>da seduti</strong>, con una sedia stabile, e <strong>in piedi</strong>, con un appoggio vicino. Scegli quella giusta per oggi: domani è un altro giorno.</p>
+    <ul><li>Equilibrio progressivo, vicino a un muro</li><li>Forza delle gambe e delle braccia</li><li>Mobilità di spalle, anche e caviglie</li></ul></article>
+  <article class="card" id="tavola"><p class="kicker">A tavola</p><h2>Mangiare con gusto</h2>
+    <p>Idee semplici e siciliane per avere energia al mattino e proteine a sufficienza per i muscoli. Nessuna dieta prescritta: per le scelte personali parla con il tuo medico.</p>
+    <ul><li>Colazione che regge fino a pranzo</li><li>Acqua durante la giornata</li><li>La spesa del mercato, di stagione</li></ul></article>
+  <article class="card" id="testa"><p class="kicker">Testa e cuore</p><h2>Respiro e parola</h2>
+    <p>Un minuto di respiro lento: inspira contando fino a 4, espira contando fino a 6, cinque volte. Poi la parola del giorno, detta ad alta voce.</p>
+    <p class="note">Benessere e ritualità, non terapia.</p></article>
+  <article class="card" id="catania"><p class="kicker">Catania insieme</p><h2>Il gruppo, il caffè, le cuffie</h2>
+    <p>Stiamo formando il primo gruppo a Catania: mattine di movimento, la camminata guidata con le cuffie e il caffè dopo, che fa parte del programma.</p>
+    <p><strong>Giorni, orari e prezzo non sono ancora chiusi:</strong> li decidiamo con le agende di Alessandra e Trajano. Dicci la tua disponibilità nella lista qui sotto.</p></article>
+</section>
+
+<section class="split" id="settimana">
+  <figure><img src="assets/casal-cuffie.jpg" alt="Trajano e Alessandra con le cuffie, pronti per la camminata guidata"></figure>
+  <div><p class="kicker">La mia settimana</p><h2>Una settimana tipo</h2>
+  <ul class="weeklist">
+    <li><strong>Ogni mattina</strong> — Buongiorno Muoviti, 3 minuti a casa.</li>
+    <li><strong>Una mattina</strong> — ginnastica funzionale e mobility con Alessandra.</li>
+    <li><strong>Una mattina</strong> — danza e musica con Trajano. Entrambi presenti, sempre caffè dopo.</li>
+    <li><strong>Il sabato</strong> — camminata guidata con le cuffie, musica e parola.</li>
+  </ul>
+  <p class="note">Disegno in formazione: gli orari definitivi arrivano con il primo gruppo.</p></div>
+</section>
+
+<section class="card" id="riconoscimenti">
+  <p class="kicker">Riconoscimenti</p><h2>I più presenti</h2>
+  <div class="grid3">
+    <article><p class="big-star">★</p><h3>Prima stella</h3><p>7 giorni di presenza.</p><div class="bar"><i id="bar7"></i></div></article>
+    <article><p class="big-star">★★</p><h3>Seconda stella</h3><p>15 giorni di presenza.</p><div class="bar"><i id="bar15"></i></div></article>
+    <article><p class="big-star">✦</p><h3>Sigillo del mese</h3><p>25 presenze nello stesso mese: il livello massimo. I sigilli restano tuoi, con mese e anno.</p><div class="bar"><i id="bar25"></i></div></article>
+  </div>
+  <p id="myStats" role="status">Crea il profilo gratuito qui sotto per contare le tue presenze.</p>
+  <h3>Classifica del mese</h3>
+  <p class="note">Solo chi dà il consenso esplicito appare, con il solo nome. La classifica riparte da zero ogni mese; stelle e sigilli restano.</p>
+  <ol class="ranking" id="rankingList"><li>La classifica di questo mese è ancora vuota. Il primo nome può essere il tuo.</li></ol>
+  <div class="saturday"><h3>Il sabato dei riconoscimenti</h3>
+  <p>Una volta al mese, il sabato con la comunità: i nomi dei più presenti vengono detti ad alta voce, con l’applauso di tutti e un certificato. Data e luogo arrivano con il primo gruppo.</p></div>
+</section>
+
+<section class="split reverse" id="chisiamo">
+  <div><p class="kicker">Chi siamo</p><h2>Alessandra e Trajano</h2>
+  <p><strong>Alessandra Barone</strong> — corpo e cura: ginnastica funzionale, mobility, Pilates ed equilibrio, con attenzione individuale.</p>
+  <p><strong>Trajano Ferrari</strong> — energia e parola: danza, musica, camminata guidata e motivazione, da anni con le sue classi a Catania.</p>
+  <p><strong>Insieme</strong> — la comunità: ricevere per nome, il caffè dopo, accorgersi di chi manca e chiamarlo.</p></div>
+  <figure><img src="assets/alessandra-cuffie.jpg" alt="Alessandra sorride nel parco con le cuffie"></figure>
+</section>
+
+<section class="card form-card" id="lista">
+  <p class="kicker">Primo gruppo · Catania</p><h2>Entra nella lista di attesa</h2>
+  <p>Lascia i tuoi dati: ti avvisiamo quando il primo gruppo parte, con giorni, orari e prezzo definitivi. Nessuno spam.</p>
+  <form id="waitlistForm">
+    <label>Nome e cognome<input name="name" required autocomplete="name"></label>
+    <label>Età<input name="age" type="number" min="18" max="110" required inputmode="numeric"></label>
+    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    <label>WhatsApp<input name="whatsapp" type="tel" required autocomplete="tel" placeholder="+39 …"></label>
+    <label>Quando sei disponibile?
+      <select name="availability"><option>Mattine in settimana</option><option>Sabato mattina</option><option>Solo online</option><option>Tutte</option></select></label>
+    <label class="check"><input type="checkbox" name="consent" required> Accetto di essere contattato/a per il primo gruppo Muoviti Insieme.</label>
+    <label class="check"><input type="checkbox" name="whatsapp_optin"> Voglio anche il promemoria del Buongiorno su WhatsApp (facoltativo).</label>
+    <button class="btn big" type="submit">Voglio esserci</button>
+    <p id="waitlistStatus" role="status"></p>
+  </form>
+</section>
+
+<section class="card form-card" id="profilo">
+  <p class="kicker">Profilo gratuito · senza password</p><h2>Conta le tue presenze</h2>
+  <p>Il profilo resta su questo dispositivo con un codice di recupero. Puoi scegliere di apparire nella classifica mensile oppure restare privato/a: senza consenso non appari mai.</p>
+  <form id="profileForm">
+    <label>Il tuo nome<input name="name" required autocomplete="name"></label>
+    <label class="check"><input type="checkbox" name="ranking_consent"> Voglio apparire nella classifica mensile con il mio nome.</label>
+    <button class="btn" type="submit">Crea il mio profilo</button>
+    <p id="profileStatus" role="status"></p>
+  </form>
+  <div class="profile-actions">
+    <button class="btn ghost" id="toggleRanking" type="button" hidden>Esci dalla classifica</button>
+    <button class="btn ghost" id="deleteProfile" type="button" hidden>Cancella il profilo</button>
+  </div>
+</section>
+
+<section class="card" id="installa">
+  <p class="kicker">Come un’app, senza scaricare nulla</p><h2>Salva Muoviti sulla schermata Home</h2>
+  <div class="grid2">
+    <article><h3>iPhone</h3><ol><li>Apri questa pagina in Safari.</li><li>Tocca <strong>Condividi</strong>.</li><li>Scegli <strong>Aggiungi alla schermata Home</strong>.</li></ol></article>
+    <article><h3>Android</h3><ol><li>Apri questa pagina in Chrome.</li><li>Tocca il menu <strong>⋮</strong>.</li><li>Scegli <strong>Aggiungi a schermata Home</strong>.</li></ol></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="brand-foot">MUOVITI INSIEME · Catania</p>
+  <p>muoversi, sentirsi vivi, insieme — Alessandra Barone e Trajano Ferrari.</p>
+  <p class="note">Contenuti di benessere generale, non consigli medici. Fermati in caso di dolore o giramento di testa e parla con il tuo medico per le scelte personali. I dati della lista e delle presenze sono usati solo per Muoviti Insieme; la classifica mostra solo chi ha dato consenso esplicito.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

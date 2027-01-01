@@ -1,0 +1,5 @@
+# Mirror/preview dello stesso repo. Nessun database qui:
+# il frontend chiama l'API Cloudflare su https://muovitiinsieme.it/api
+[build]
+  publish = "public"
+  command = "echo 'sito statico, nessuna build'"
