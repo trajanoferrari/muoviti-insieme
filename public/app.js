@@ -149,3 +149,22 @@ document.getElementById("deleteProfile").addEventListener("click", async () => {
     document.getElementById("profileStatus").textContent = "Profilo cancellato.";
   } catch (e) { alert("Non è andato: " + e.message); }
 });
+
+// Movimento allo scroll: gli elementi entrano quando diventano visibili.
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js-motion");
+  const items = document.querySelectorAll("main > section:not(.hero), .grid3 > article, .grid2 > article, .days > article, .place-gallery > figure, .split > figure");
+  items.forEach((el, i) => {
+    el.classList.add("reveal");
+    if (el.matches(".split > figure")) el.classList.add(i % 2 ? "reveal-right" : "reveal-left");
+    const siblings = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+    el.style.setProperty("--d", Math.min(siblings, 5) * 90 + "ms");
+  });
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }, { threshold: 0.01, rootMargin: "0px 0px -4% 0px" });
+  items.forEach(el => io.observe(el));
+  const showNear = () => items.forEach(el => { const r = el.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) el.classList.add("in"); });
+  addEventListener("scroll", showNear, { passive: true }); setTimeout(showNear, 400);
+})();

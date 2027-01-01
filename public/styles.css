@@ -74,3 +74,63 @@ footer{max-width:1180px;margin:0 auto;padding:40px 22px 70px}
 .place-cards{margin-top:8px}
 .place-cta{margin-top:30px}
 @media(max-width:860px){.place-gallery{grid-template-columns:1fr}.place-gallery img{aspect-ratio:4/3}}
+
+/* --- Volume, movimento e barre liquide (standard pannello) --- */
+:root{--raise:14px 14px 30px rgba(190,150,110,.28),-12px -12px 28px rgba(255,255,255,.95),inset 0 2px 0 #fff;--raise-sm:8px 8px 18px rgba(190,150,110,.25),-7px -7px 16px rgba(255,255,255,.95),inset 0 2px 0 #fff;--inset:inset 6px 6px 14px rgba(190,150,110,.30),inset -6px -6px 14px rgba(255,255,255,.95)}
+body{background:radial-gradient(900px 520px at 85% -5%,#ffe3c2 0,transparent 60%),radial-gradient(800px 500px at -10% 30%,#ffd9d2 0,transparent 55%),var(--cream)}
+.top{box-shadow:0 10px 30px rgba(43,18,38,.10)}
+.top nav a{padding:8px 12px;border-radius:999px;transition:background .25s,box-shadow .25s,transform .25s}
+.top nav a:hover{background:var(--card);box-shadow:var(--raise-sm);transform:translateY(-1px)}
+.btn{position:relative;background:linear-gradient(145deg,#ff7a5c,var(--coral) 55%,#e83a2a);box-shadow:10px 12px 26px rgba(255,79,61,.38),-6px -6px 16px rgba(255,255,255,.75),inset 0 3px 0 rgba(255,255,255,.55),inset 0 -5px 0 rgba(120,20,10,.28);transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .22s}
+.btn:hover{transform:translateY(-3px) scale(1.015);box-shadow:14px 18px 34px rgba(255,79,61,.42),-6px -6px 16px rgba(255,255,255,.75),inset 0 3px 0 rgba(255,255,255,.6),inset 0 -5px 0 rgba(120,20,10,.28)}
+.btn:active{transform:translateY(2px) scale(.985);box-shadow:inset 6px 8px 18px rgba(120,20,10,.35),inset -4px -4px 12px rgba(255,255,255,.35)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.btn.ghost{background:linear-gradient(145deg,#fff,var(--card));box-shadow:var(--raise-sm)}
+.btn.ghost:active{box-shadow:var(--inset)}
+.card{background:linear-gradient(150deg,#fffefb,var(--card) 60%,#fff3e2);box-shadow:var(--raise);border:1px solid rgba(255,255,255,.8)}
+.grid3 article,.grid2 article,.days article{background:linear-gradient(150deg,#fff,#fffaf1);box-shadow:var(--raise-sm);border:1px solid rgba(255,255,255,.85);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+@media(hover:hover) and (pointer:fine){.grid3 article:hover,.grid2 article:hover,.days article:hover{transform:translateY(-6px);box-shadow:16px 20px 38px rgba(190,150,110,.32),-10px -10px 24px rgba(255,255,255,.95),inset 0 2px 0 #fff}}
+.hero-photo img,.split img,.place-gallery img{box-shadow:18px 22px 44px rgba(43,18,38,.24),-10px -10px 28px rgba(255,255,255,.8)}
+.chips li{box-shadow:6px 8px 16px rgba(43,18,38,.25),inset 0 2px 0 rgba(255,255,255,.25),inset 0 -3px 0 rgba(0,0,0,.3)}
+.steps i{box-shadow:7px 9px 18px rgba(43,18,38,.28),inset 0 3px 0 rgba(255,255,255,.35),inset 0 -4px 0 rgba(0,0,0,.25)}
+.week i{background:linear-gradient(145deg,#fff3e2,#f3dfc8);box-shadow:var(--raise-sm)}
+.week i.done{background:linear-gradient(145deg,#ff7a5c,var(--coral));box-shadow:8px 10px 20px rgba(255,79,61,.42),inset 0 3px 0 rgba(255,255,255,.5),inset 0 -4px 0 rgba(120,20,10,.3)}
+input,select{border:0;background:linear-gradient(145deg,#fffdf8,#fff6ea);box-shadow:var(--inset);transition:box-shadow .25s}
+input:focus,select:focus{box-shadow:var(--inset),0 0 0 4px rgba(255,197,49,.45)}
+.saturday{box-shadow:16px 20px 40px rgba(43,18,38,.35),inset 0 2px 0 rgba(255,255,255,.18)}
+/* Barre liquide: canale incassato, riempimento con onda e riflesso */
+.bar{height:26px;background:linear-gradient(180deg,#eed9bd,#f7e8d2);box-shadow:inset 5px 5px 12px rgba(160,115,70,.38),inset -5px -5px 12px rgba(255,255,255,.95);position:relative}
+.bar i{position:relative;min-width:0;background:linear-gradient(180deg,#ffd95e 0,var(--sun) 35%,#ff8a3d 75%,var(--coral) 100%);box-shadow:inset 0 3px 0 rgba(255,255,255,.65),inset 0 -6px 10px rgba(160,40,10,.35),4px 0 14px rgba(255,122,61,.45);transition:width 1.4s cubic-bezier(.22,1,.36,1)}
+.bar i::before{content:"";position:absolute;inset:0;border-radius:999px;background:repeating-linear-gradient(115deg,rgba(255,255,255,.22) 0 14px,transparent 14px 30px);background-size:60px 100%}
+.bar i::after{content:"";position:absolute;top:3px;left:10px;right:10px;height:7px;border-radius:999px;background:rgba(255,255,255,.55);filter:blur(1px)}
+/* Movimento allo scroll (attivato da JS: senza JS tutto resta visibile) */
+@media (prefers-reduced-motion:no-preference){
+ section{animation:none}
+ .js-motion .reveal{opacity:0;transform:translateY(38px) scale(.985);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms);will-change:opacity,transform}
+ .js-motion .reveal.in{opacity:1;transform:none}
+ .js-motion .reveal-left{transform:translateX(-44px)}
+ .js-motion .reveal-right{transform:translateX(44px)}
+ .js-motion .reveal-left.in,.js-motion .reveal-right.in{transform:none}
+ .bar i::before{animation:liquidflow 2.6s linear infinite}
+ @keyframes liquidflow{from{background-position:0 0}to{background-position:60px 0}}
+ .steps i{animation:stepbob 2.4s ease-in-out infinite}
+ .steps i:nth-child(2){animation-delay:.18s}.steps i:nth-child(3){animation-delay:.36s}.steps i:nth-child(4){animation-delay:.54s}
+ @keyframes stepbob{0%,100%{margin-top:0}50%{margin-top:-7px}}
+ .big-star{display:inline-block;animation:starpulse 2.8s ease-in-out infinite}
+ @keyframes starpulse{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.12) rotate(6deg)}}
+}
+@media (prefers-reduced-motion:reduce){.js-motion .reveal{opacity:1;transform:none;transition:none}}
+/* Foto coppia approvata: incastrata full-bleed, senza box */
+.hero{align-items:stretch;overflow:visible}
+.hero-text{align-self:center;padding:24px 0}
+.hero-photo{margin:-40px min(-22px,calc((1180px - 100vw)/2 - 22px)) -56px 0;min-height:640px}
+.hero-photo img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 28%;border-radius:56px 0 0 56px;box-shadow:-24px 30px 60px rgba(43,18,38,.30)}
+@media(max-width:860px){
+ .hero-photo{margin:8px -18px -40px;min-height:0}
+ .hero-photo img{aspect-ratio:4/5;height:auto;border-radius:40px 40px 0 0;object-position:center 22%}
+}
+
+html,body{overflow-x:clip}
+#base figure{margin:0}#base img{aspect-ratio:4/5;object-position:center 30%}
+#chisiamo figure{margin:0}#chisiamo img{aspect-ratio:4/5;object-position:center 22%}
+#settimana figure{margin:0}
